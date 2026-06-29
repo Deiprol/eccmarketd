@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-06-29 16:00">
+  <shop>
+
+    <name>ECC Market</name>
+    <company>ECC Market</company>
+    <url>https://eccmarket.ru/</url>
+
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+
+    <categories>
+      <category id="1">3D принтеры</category>
+      <category id="2" parentId="1">Промышленные 3D принтеры</category>
+      <category id="3" parentId="1">Настольные 3D принтеры</category>
+      <category id="4">3D пластики</category>
+    </categories>
+
+    <vendors>
+      <vendor isFeatured="true">MINGDA</vendor>
+      <vendor isFeatured="true">Elegoo</vendor>
+      <vendor>ИКЦ</vendor>
+    </vendors>
+
+    <offers>
+
+      <offer id="102013" group_id="1000" available="true">
+        <name>Промышленный 3D принтер MINGDA MD-1000 Pro</name>
+        <vendor>MINGDA</vendor>
+        <model>MD-1000 Pro</model>
+        <typePrefix>Промышленный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/catalog/promyshlennye-3d-printery/mingda-md-1000-pro/</url>
+        <categoryId>2</categoryId>
+        <currencyId>RUR</currencyId>
+        <description>Промышленный широкоформатный FDM 3D-принтер с областью печати 1000×1000×1000 мм.</description>
+        <param name="Технология">FDM</param>
+        <param name="Область печати">1000×1000×1000 мм</param>
+      </offer>
+
+      <offer id="102014" group_id="1001" available="true">
+        <name>Промышленный 3D принтер MINGDA MD-1000D</name>
+        <vendor>MINGDA</vendor>
+        <model>MD-1000D</model>
+        <typePrefix>Промышленный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/</url>
+        <categoryId>2</categoryId>
+        <currencyId>RUR</currencyId>
+        <description>Промышленный FDM 3D-принтер серии MD.</description>
+      </offer>
+
+      <offer id="102015" group_id="1002" available="true">
+        <name>Промышленный 3D принтер MINGDA MD-600 Pro</name>
+        <vendor>MINGDA</vendor>
+        <model>MD-600 Pro</model>
+        <typePrefix>Промышленный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/</url>
+        <categoryId>2</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>750000</price>
+        <description>Промышленный FDM принтер с большой областью построения.</description>
+      </offer>
+
+      <offer id="102016" group_id="1003" available="true">
+        <name>Промышленный 3D принтер MINGDA MD-600D</name>
+        <vendor>MINGDA</vendor>
+        <model>MD-600D</model>
+        <typePrefix>Промышленный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/</url>
+        <categoryId>2</categoryId>
+        <currencyId>RUR</currencyId>
+        <description>Двухэкструдерный промышленный 3D-принтер.</description>
+      </offer>
+
+      <offer id="201001" group_id="2001" available="true">
+        <name>Настольный фотополимерный принтер Elegoo Mars 4 Ultra</name>
+        <vendor>Elegoo</vendor>
+        <model>Mars 4 Ultra</model>
+        <typePrefix>Фотополимерный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/</url>
+        <categoryId>3</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>34800</price>
+      </offer>
+
+      <offer id="201002" group_id="2002" available="true">
+        <name>Настольный фотополимерный принтер Elegoo Mars 5 Ultra</name>
+        <vendor>Elegoo</vendor>
+        <model>Mars 5 Ultra</model>
+        <typePrefix>Фотополимерный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/</url>
+        <categoryId>3</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>31700</price>
+      </offer>
+
+      <offer id="201003" group_id="2003" available="true">
+        <name>Настольный фотополимерный принтер Elegoo Saturn 4</name>
+        <vendor>Elegoo</vendor>
+        <model>Saturn 4</model>
+        <typePrefix>Фотополимерный 3D принтер</typePrefix>
+        <url>https://eccmarket.ru/</url>
+        <categoryId>3</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>43100</price>
+      </offer>
+
+      <offer id="300001" group_id="3000" available="true">
+        <name>ABS пластик ИКЦ 1.75 мм красный</name>
+        <vendor>ИКЦ</vendor>
+        <typePrefix>Пластик для 3D печати</typePrefix>
+        <categoryId>4</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>2520</price>
+        <param name="Материал">ABS</param>
+        <param name="Цвет">Красный</param>
+        <param name="Диаметр">1.75 мм</param>
+      </offer>
+
+      <offer id="300002" group_id="3001" available="true">
+        <name>ABS пластик ИКЦ 1.75 мм зелёный</name>
+        <vendor>ИКЦ</vendor>
+        <typePrefix>Пластик для 3D печати</typePrefix>
+        <categoryId>4</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>2520</price>
+        <param name="Материал">ABS</param>
+        <param name="Цвет">Зелёный</param>
+        <param name="Диаметр">1.75 мм</param>
+      </offer>
+
+      <offer id="300003" group_id="3002" available="true">
+        <name>ABS пластик ИКЦ 1.75 мм синий</name>
+        <vendor>ИКЦ</vendor>
+        <typePrefix>Пластик для 3D печати</typePrefix>
+        <categoryId>4</categoryId>
+        <currencyId>RUR</currencyId>
+        <price>2520</price>
+        <param name="Материал">ABS</param>
+        <param name="Цвет">Синий</param>
+        <param name="Диаметр">1.75 мм</param>
+      </offer>
+
+    </offers>
+
+  </shop>
+</yml_catalog>
